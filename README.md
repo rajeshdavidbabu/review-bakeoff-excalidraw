@@ -1,4 +1,6 @@
 > **Code review sandbox.** This repository holds snapshots of [Excalidraw](https://github.com/excalidraw/excalidraw), the open-source whiteboard by Excalidraw, used under its MIT licence (see LICENSE). It is not affiliated with or endorsed by the Excalidraw project. Please report issues and send contributions upstream, not here.
+>
+> Results and answer key of the code review test: [RESULTS.md](RESULTS.md). Mistakes in the test: https://github.com/rajeshdavidbabu/ledgerlite-demo/issues
 
 <a href="https://excalidraw.com/" target="_blank" rel="noopener">
   <picture>
